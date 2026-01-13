@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Botón para iniciar el escaneo WiFi -->
+    <Button
+        android:id="@+id/btnScanWiFi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Escaneo WiFi" />
+
+    <!-- TextView para mostrar los valores escaneados en tiempo real -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="340dp">
+
+        <TextView
+            android:id="@+id/tvWiFiValues"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:text="Resultados del Escaneo"
+            android:textSize="16sp" />
+
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/tvWiFiUbi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="16dp"
+        android:text="RESULTADO UBICACION SCAN:"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+</LinearLayout>
